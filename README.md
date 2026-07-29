@@ -8,10 +8,7 @@
 
 <p>
   <img src="https://i.giphy.com/XR9cbNEfzDrFe.gif" alt="Calavera Hackeando GIF" width="250" align="right">
-  👨‍💻 Estudiante de <strong>Ciberseguridad</strong> y <strong>Administración de Sistemas (ASIR)</strong>.<br>
-  🎯 Apasionado por la defensa de redes (Blue Team) y la seguridad ofensiva (Red Team).<br>
-  🚀 Enfocado en aplicar la disciplina y la resolución de problemas para proteger infraestructuras tecnológicas.<br>
-  🔧 Convirtiendo la teoría en práctica a través de la formación continua y la experiencia en entornos reales.
+  🚀 Enfocado en aplicar mi disciplina en la automatización de tareas y redes, aplicare mis conocimientos de python y otros lenguajes para una evolución<br>
 </p>
 
 <br clear="both"/>
@@ -40,26 +37,13 @@
 
 ## 🎓 Formación y Certificaciones
 
-- **Máster en Ciberseguridad**
-  *En curso (2024 – 2026)*
-
 - **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**
-  *En curso (2024 – 2026)*
+  (2024 – 2026)*
 
 - **Certificaciones destacadas:**
   -  IBM: **Backend Development (Python, Flask, Django)**
   - Cisco: **CCST Cybersecurity**
-  - Microsoft: **Security, Compliance, and Identity Fundamentals**
-
----
-## 💼 Experiencia Reciente
-
-<p>
-  <strong>Desarrollador Web Junior (Prácticas)</strong><br>
-  Experiencia en un entorno de desarrollo profesional, contribuyendo a la actualización y mantenimiento de aplicaciones web.<br><br>
-  <strong>Tecnologías clave:</strong> Git, Bootstrap, JavaScript.
-</p>
-
+  - Microsoft SC-900: **Security, Compliance, and Identity Fundamentals**
 ----
 
 ## 📩 Contacto

@@ -38,12 +38,12 @@
 ## 🎓 Formación y Certificaciones
 
 - **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**
-  (2024 – 2026)
 
 - **Certificaciones destacadas:**
   -  IBM: **Backend Development (Python, Flask, Django)**
   - Cisco: **CCST Cybersecurity**
   - Microsoft SC-900: **Security, Compliance, and Identity Fundamentals**
+  - CCNA 200-301: **— en preparación, examen enero 2027**
 ----
 
 ## 📩 Contacto
